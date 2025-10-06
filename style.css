@@ -1,0 +1,15 @@
+#carousel-div {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+#carousel-img {
+  width: 600px;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 10px;
+  opacity: 1;
+  transition: opacity 0.5s ease-in-out; 
+}
